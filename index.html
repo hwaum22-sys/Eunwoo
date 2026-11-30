@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>모찌 비서실 · 정은우 님</title>
-<meta name="theme-color" content="#8FD6F6">
+<meta name="theme-color" content="#7FD0F3">
+<meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -34,12 +35,13 @@
       radial-gradient(900px 420px at 12% -8%, #E7F7FF 0%, rgba(231,247,255,0) 60%),
       radial-gradient(760px 380px at 92% 6%, #F1FBFF 0%, rgba(241,251,255,0) 55%),
       linear-gradient(180deg,#F7FCFF 0%,#F2FAFF 40%,#EFF8FE 100%);
-    background-attachment:fixed;
+    background-attachment:scroll;
     -webkit-font-smoothing:antialiased;
     text-rendering:optimizeLegibility;
     letter-spacing:-0.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
     min-height:100vh;
-    overflow-x:hidden;
   }
   button{font-family:inherit}
   a{color:inherit}
@@ -52,7 +54,7 @@
     border-radius:0 0 34px 34px;
     background:
       radial-gradient(120% 78% at 50% -18%, rgba(255,255,255,.95) 0%, rgba(255,255,255,0) 62%),
-      linear-gradient(178deg,#7FD0F3 0%,#A9E0FA 34%,#DCF3FE 68%,#F2FBFF 100%);
+      linear-gradient(178deg,#6FC9F0 0%,#9BDCF9 34%,#D8F1FE 68%,#F2FBFF 100%);
     overflow:hidden;
     isolation:isolate;
   }
@@ -65,13 +67,13 @@
   .face{
     flex:none;width:44px;height:44px;border-radius:15px;display:grid;place-items:center;
     background:linear-gradient(160deg,#FFFFFF,#E4F6FF);
-    color:var(--sky-600);font-weight:900;font-size:23px;line-height:1;padding-bottom:3px;
     box-shadow:0 6px 16px -8px rgba(31,134,188,.55), inset 0 0 0 1px rgba(255,255,255,.9);
   }
+  .face svg{width:28px;height:28px;display:block}
   .brand-txt{min-width:0}
   .eyebrow{
     margin:0 0 2px;font-size:10.5px;font-weight:700;letter-spacing:.14em;
-    color:#3D7E9F;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    color:#1E5F82;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
   h1{
     margin:0;font-size:clamp(20px,5.6vw,25px);line-height:1.22;letter-spacing:-.035em;
@@ -79,7 +81,7 @@
   }
   h1 .who{font-size:.62em;font-weight:700;color:#3B7796;letter-spacing:-.01em}
   .stamp{
-    flex:none;display:inline-flex;align-items:center;gap:6px;
+    flex:none;margin-left:auto;display:inline-flex;align-items:center;gap:6px;
     font-size:11px;font-weight:700;color:#2A6A8C;white-space:nowrap;
     background:rgba(255,255,255,.66);border:1px solid rgba(255,255,255,.92);
     padding:7px 10px;border-radius:999px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
@@ -151,8 +153,10 @@
   }
   .clr.show{display:grid}
   .pills{
-    display:flex;gap:7px;margin-top:9px;overflow-x:auto;padding-bottom:2px;
+    display:flex;gap:7px;margin-top:9px;overflow-x:auto;padding:0 22px 2px 0;
     scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 22px),rgba(0,0,0,0) 100%);
+    mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 22px),rgba(0,0,0,0) 100%);
   }
   .pills::-webkit-scrollbar{display:none}
   .pill{
@@ -210,9 +214,9 @@
     box-shadow:inset 0 0 0 1px rgba(255,255,255,.7);
   }
   .head-txt{min-width:0;display:block}
-  .row1{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .row1{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
   .title{
-    font-size:14.5px;font-weight:800;letter-spacing:-.025em;color:#0E3E5C;line-height:1.32;
+    min-width:0;font-size:14.5px;font-weight:800;letter-spacing:-.025em;color:#0E3E5C;line-height:1.32;
   }
   .meta{
     display:block;margin-top:3px;font-size:12px;font-weight:500;color:#7796AA;line-height:1.4;
@@ -291,6 +295,7 @@
     .stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
     .stat{padding:12px 13px}
     .stat b{font-size:21px}
+    .stage{max-width:600px;margin-left:auto;margin-right:auto}
     .hero{padding-left:22px;padding-right:22px}
     .toolbar{padding-left:22px;padding-right:22px}
     main{padding-left:22px;padding-right:22px}
@@ -307,7 +312,19 @@
   <header class="hero">
     <div class="hero-top">
       <div class="brand">
-        <div class="face" aria-hidden="true">ㅁ</div>
+        <div class="face" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none">
+            <rect x="7" y="7" width="30" height="30" rx="10.5" fill="#57B9E7"/>
+            <path d="M7 17.5C7 11.2 11.2 7 17.5 7h9C32.8 7 37 11.2 37 17.5v2C37 13.7 32.8 11 27 11H17C11.2 11 7 13.7 7 19.5z" fill="#9BDBF7"/>
+            <circle cx="17" cy="21" r="2.6" fill="#123B52"/>
+            <circle cx="27" cy="21" r="2.6" fill="#123B52"/>
+            <circle cx="17.8" cy="20.2" r="0.9" fill="#fff"/>
+            <circle cx="27.8" cy="20.2" r="0.9" fill="#fff"/>
+            <path d="M18.6 26.4q3.4 3 6.8 0" stroke="#123B52" stroke-width="1.8" stroke-linecap="round"/>
+            <ellipse cx="12.6" cy="25.4" rx="2.5" ry="1.5" fill="#FFA8BC" opacity="0.85"/>
+            <ellipse cx="31.4" cy="25.4" rx="2.5" ry="1.5" fill="#FFA8BC" opacity="0.85"/>
+          </svg>
+        </div>
         <div class="brand-txt">
           <p class="eyebrow">Mozi Office · 2026.12.01</p>
           <h1>모찌 비서실 <span class="who">· 정은우 님</span></h1>
@@ -319,16 +336,16 @@
     <div class="stage">
       <span class="chip a"><span class="g"></span>비서실 가동 중</span>
       <span class="chip b"><span class="g"></span>다음 실행 06:05</span>
-      <svg class="art" viewBox="0 0 640 540" role="img" aria-label="모찌가 모니터 앞에서 일하는 아늑한 비서실 일러스트">
+      <svg class="art" viewBox="0 72 640 468" role="img" aria-label="모찌가 모니터 앞에서 일하는 아늑한 비서실 일러스트">
         <defs>
           <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#F8FDFF"/><stop offset="1" stop-color="#DCEFFB"/>
+            <stop offset="0" stop-color="#F2FAFF"/><stop offset="1" stop-color="#CBE7F8"/>
           </linearGradient>
           <linearGradient id="wallR" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="#EAF5FE"/><stop offset="1" stop-color="#C8E4F6"/>
+            <stop offset="0" stop-color="#E1F2FD"/><stop offset="1" stop-color="#B3DBF2"/>
           </linearGradient>
           <linearGradient id="floorG" x1="0" y1="0" x2="0.3" y2="1">
-            <stop offset="0" stop-color="#D3ECFA"/><stop offset="1" stop-color="#AAD7F0"/>
+            <stop offset="0" stop-color="#C9E8FA"/><stop offset="1" stop-color="#93C9E6"/>
           </linearGradient>
           <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#8FD4F5"/><stop offset="1" stop-color="#DFF4FF"/>
@@ -337,7 +354,7 @@
             <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDF8FF"/>
           </linearGradient>
           <linearGradient id="bodyG" x1="0.15" y1="0" x2="0.85" y2="1">
-            <stop offset="0" stop-color="#A9E2FA"/><stop offset="0.55" stop-color="#6EC6EE"/><stop offset="1" stop-color="#3FA6DA"/>
+            <stop offset="0" stop-color="#9BDDF9"/><stop offset="0.55" stop-color="#59BCEA"/><stop offset="1" stop-color="#2F96CE"/>
           </linearGradient>
           <radialGradient id="screenGlow" cx="0.5" cy="0.5" r="0.5">
             <stop offset="0" stop-color="#BEE9FF" stop-opacity="0.9"/>
@@ -356,14 +373,12 @@
         </defs>
 
         <!-- room shell -->
-        <rect width="640" height="540" fill="#EAF7FF"/>
         <path d="M50 385 L320 250 L320 120 L50 255 Z" fill="url(#wallL)"/>
         <path d="M320 250 L590 385 L590 255 L320 120 Z" fill="url(#wallR)"/>
         <path d="M320 250 L590 385 L320 520 L50 385 Z" fill="url(#floorG)"/>
         <path d="M320 250 L320 120" stroke="#B9DCF0" stroke-width="2" opacity="0.7"/>
         <path d="M50 385 L320 250 L590 385" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.75"/>
         <path d="M50 385 L320 250 L590 385" fill="none" stroke="#9CCBE6" stroke-width="1" opacity="0.5"/>
-        <rect width="640" height="300" fill="url(#roomLight)"/>
 
         <!-- window frame on right wall -->
         <g transform="matrix(1,0.5,0,-1,320,250)">
@@ -937,6 +952,9 @@
         x.setAttribute("aria-pressed", x === p ? "true" : "false");
       });
       apply();
+      if (p.scrollIntoView) {
+        try { p.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" }); } catch (e) {}
+      }
     });
   });
 
