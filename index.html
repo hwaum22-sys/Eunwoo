@@ -10,7 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="모찌 비서실">
-<meta name="description" content="모찌가 정리한 2026년 12월 1일 비서실 대시보드">
+<meta name="description" content="모찌가 정리한 2026년 12월 3일 비서실 대시보드">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -326,16 +326,16 @@
           </svg>
         </div>
         <div class="brand-txt">
-          <p class="eyebrow">Mozi Office · 2026.12.01</p>
+          <p class="eyebrow">Mozi Office · 2026.12.03</p>
           <h1>모찌 비서실 <span class="who">· 정은우 님</span></h1>
         </div>
       </div>
-      <div class="stamp"><span class="live-dot"></span>2026.12.01 04:45 KST</div>
+      <div class="stamp"><span class="live-dot"></span>2026.12.03 05:17 KST</div>
     </div>
 
     <div class="stage">
-      <span class="chip a"><span class="g"></span>비서실 가동 중</span>
-      <span class="chip b"><span class="g"></span>다음 실행 06:05</span>
+      <span class="chip a"><span class="g"></span>자동 감시 3건 가동 중</span>
+      <span class="chip b"><span class="g"></span>택배 1시간마다 확인</span>
       <svg class="art" viewBox="0 72 640 468" role="img" aria-label="모찌가 모니터 앞에서 일하는 아늑한 비서실 일러스트">
         <defs>
           <linearGradient id="wallL" x1="0" y1="0" x2="0" y2="1">
@@ -544,10 +544,10 @@
     </div>
 
     <div class="stats">
-      <div class="stat"><i class="dot" style="background:#2FB98A"></i><b>1</b><em>건</em><span class="lb">완료</span></div>
-      <div class="stat"><i class="dot" style="background:#38A6DC"></i><b>2</b><em>건</em><span class="lb">예약</span></div>
-      <div class="stat"><i class="dot" style="background:#E9A33A"></i><b>6</b><em>건</em><span class="lb">대기 · 조회</span></div>
-      <div class="stat"><i class="dot" style="background:#8B84E6"></i><b>+350</b><em>P</em><span class="lb">오늘 적립</span></div>
+      <div class="stat"><i class="dot" style="background:#2FB98A"></i><b>5</b><em>건</em><span class="lb">완료</span></div>
+      <div class="stat"><i class="dot" style="background:#38A6DC"></i><b>3</b><em>건</em><span class="lb">자동 감시</span></div>
+      <div class="stat"><i class="dot" style="background:#E9A33A"></i><b>7</b><em>건</em><span class="lb">대기 · 결정</span></div>
+      <div class="stat"><i class="dot" style="background:#8B84E6"></i><b>+350</b><em>원</em><span class="lb">리뷰 적립</span></div>
     </div>
   </header>
 
@@ -555,13 +555,13 @@
   <div class="toolbar" id="toolbar">
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
-      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="검색 · 오사카, 장려금, 상품권…" aria-label="항목 검색">
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="검색 · 택배, 장려금, 상품권…" aria-label="항목 검색">
       <button class="clr" id="clr" type="button" aria-label="검색어 지우기">✕</button>
     </div>
     <div class="pills" id="pills">
       <button class="pill" data-cat="all" aria-pressed="true">전체 <span class="n">0</span></button>
-      <button class="pill" data-cat="reservation" aria-pressed="false">예약 · 진행중 <span class="n">0</span></button>
-      <button class="pill" data-cat="deal" aria-pressed="false">최저가 · 여행 <span class="n">0</span></button>
+      <button class="pill" data-cat="reservation" aria-pressed="false">자동 감시 <span class="n">0</span></button>
+      <button class="pill" data-cat="wait" aria-pressed="false">대기 · 결정 <span class="n">0</span></button>
       <button class="pill" data-cat="benefit" aria-pressed="false">혜택 · 이벤트 <span class="n">0</span></button>
       <button class="pill" data-cat="done" aria-pressed="false">완료 <span class="n">0</span></button>
     </div>
@@ -570,56 +570,80 @@
   <!-- ════════ CONTENT ════════ -->
   <main>
 
-    <!-- 자동 실행 -->
+    <!-- 자동 감시 -->
     <section class="group">
       <div class="group-head">
-        <h2><span class="gi">⏰</span> 예약된 자동 실행</h2>
-        <span class="cnt">2</span><span class="rule"></span>
+        <h2><span class="gi">🔄</span> 자동으로 지켜보는 중</h2>
+        <span class="cnt">3</span><span class="rule"></span>
       </div>
       <div class="cards">
 
         <article class="card" data-cat="reservation">
           <button class="card-head" aria-expanded="false" aria-controls="d1">
-            <span class="ico" style="--tint:#FFF0F3" aria-hidden="true">⏰</span>
+            <span class="ico" style="--tint:#EAF7FF" aria-hidden="true">📦</span>
             <span class="head-txt">
               <span class="row1">
-                <span class="title">홈택스 근로·자녀장려금 재확인</span>
-                <span class="badge hot">오늘 마감</span>
+                <span class="title">CJ대한통운 직구 택배 추적</span>
+                <span class="badge time">1시간마다</span>
               </span>
-              <span class="meta">오늘 06:05 자동 실행 · 기한 후 신청 마지막 날</span>
+              <span class="meta">307682411170 · 세관 심사진행 중</span>
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <div class="card-body" id="d1"><div class="inner"><div class="detail">
             <dl class="kv">
-              <dt>실행 시각</dt><dd>오늘 06:05 (KST)</dd>
-              <dt>실행 이유</dt><dd>홈택스 점검(00:00~05:59) 해제 직후</dd>
-              <dt>신청 마감</dt><dd>2026.12.01 24:00</dd>
-              <dt>확인 내용</dt><dd>근로·자녀장려금 기한 후 신청 접수 상태</dd>
+              <dt>송장</dt><dd>CJ대한통운 307682411170</dd>
+              <dt>현재 단계</dt><dd>수입(사용소비) 심사진행 · 12/2 15:48 인천공항세관</dd>
+              <dt>수입신고</dt><dd>대교관세사무소 접수 완료</dd>
+              <dt>자동 확인</dt><dd>1시간마다 상태 변화 감시</dd>
             </dl>
-            <p class="note">마지막 날이라 점검이 풀리는 즉시 자동으로 확인하고, 결과는 이 대시보드와 채팅으로 알려드릴게요.</p>
+            <p class="note">통관이 끝나고 집하·배송이 시작되면 바로 알려드려요. 일주일 넘게 멈춰 있으면 유니패스에서 보류 여부까지 확인합니다.</p>
           </div></div></div>
         </article>
 
         <article class="card" data-cat="reservation">
           <button class="card-head" aria-expanded="false" aria-controls="d2">
-            <span class="ico" style="--tint:#EAF7FF" aria-hidden="true">🔁</span>
+            <span class="ico" style="--tint:#FFF4E8" aria-hidden="true">📦</span>
             <span class="head-txt">
               <span class="row1">
-                <span class="title">네이버 쇼핑 한달사용리뷰 자동 확인</span>
-                <span class="badge time">매주 월 10:00</span>
+                <span class="title">타오바오 택배 배송 확인</span>
+                <span class="badge time">12/6 10:00</span>
               </span>
-              <span class="meta">반복 실행 · 다음 실행 12/7 (월)</span>
+              <span class="meta">중퉁택배(ZTO) 79052294277627 · 해운 이동 중</span>
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <div class="card-body" id="d2"><div class="inner"><div class="detail">
             <dl class="kv">
+              <dt>송장</dt><dd>중퉁택배(ZTO) 79052294277627</dd>
+              <dt>현재 단계</dt><dd>칭다오 환적센터 이동 중 · 전체 6%</dd>
+              <dt>발송</dt><dd>12/2 산터우 출고</dd>
+              <dt>도착 예정</dt><dd>2026.12.11</dd>
+              <dt>다음 확인</dt><dd>12/6 (일) 오전 10:00</dd>
+            </dl>
+            <p class="note">중퉁택배는 자동 추적이 안 돼서 타오바오 주문 내역에서 직접 확인해요. 한국 통관으로 넘어가면 국내 송장으로 이어서 감시할게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="reservation">
+          <button class="card-head" aria-expanded="false" aria-controls="d3">
+            <span class="ico" style="--tint:#EAF9EE" aria-hidden="true">🛍️</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">네이버쇼핑 한달사용리뷰 확인</span>
+                <span class="badge time">매주 월 10:00</span>
+              </span>
+              <span class="meta">반복 실행 · 다음 확인 12/7 (월)</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d3"><div class="inner"><div class="detail">
+            <dl class="kv">
               <dt>주기</dt><dd>매주 월요일 10:00</dd>
               <dt>다음 실행</dt><dd>2026.12.07 (월) 10:00</dd>
-              <dt>하는 일</dt><dd>작성 가능한 한달사용리뷰를 확인해 알림</dd>
+              <dt>하는 일</dt><dd>작성 가능한 한달사용리뷰를 찾아 알림</dd>
             </dl>
-            <p class="note">오늘 확인분 5건은 이미 등록을 마쳤어요. 새로 열리는 리뷰는 다음 주 월요일에 다시 확인합니다.</p>
+            <p class="note">확인된 5건은 등록을 마쳤어요. 새로 열리는 리뷰는 다음 주 월요일에 다시 확인합니다.</p>
           </div></div></div>
         </article>
 
@@ -630,23 +654,72 @@
     <section class="group">
       <div class="group-head">
         <h2><span class="gi">✅</span> 완료된 일</h2>
-        <span class="cnt">1</span><span class="rule"></span>
+        <span class="cnt">5</span><span class="rule"></span>
       </div>
       <div class="cards">
 
         <article class="card" data-cat="done">
-          <button class="card-head" aria-expanded="false" aria-controls="d3">
+          <button class="card-head" aria-expanded="false" aria-controls="d4">
+            <span class="ico" style="--tint:#FFF8E8" aria-hidden="true">🏛️</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">홈택스 근로장려금</span>
+                <span class="badge ok">413,000원</span>
+              </span>
+              <span class="meta">2025년 귀속 정기신청 · 지급 결정 · 2026.8.27 입금</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d4"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>신청</dt><dd>2025년 귀속 정기신청</dd>
+              <dt>결정</dt><dd>413,000원 지급 결정 완료</dd>
+              <dt>지급 예정</dt><dd>2026.08.27</dd>
+              <dt>확인</dt><dd>홈택스에서 결정 내역 확인</dd>
+            </dl>
+            <p class="note">더 신청할 건 없어요. 지급일 전에 한 번 더 확인해서 알려드릴게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="done">
+          <button class="card-head" aria-expanded="false" aria-controls="d5">
+            <span class="ico" style="--tint:#FFF1F6" aria-hidden="true">🗑️</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">키티 벽걸이 쓰레기통 최저가</span>
+                <span class="badge best">￥67.36</span>
+              </span>
+              <span class="meta">타오바오 장바구니 · Nanno Home 13.8L</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d5"><div class="inner"><div class="detail">
+            <div class="price best">
+              <span class="who"><span class="tag">최저</span>타오바오 · Nanno Home <span>13.8L</span></span>
+              <span class="amt">￥67.36</span>
+            </div>
+            <dl class="kv">
+              <dt>상품</dt><dd>헬로키티 벽걸이 쓰레기통 13.8L</dd>
+              <dt>확인가</dt><dd>12% 할인 적용 ￥67.36</dd>
+              <dt>결제</dt><dd>위안화 결제 · 배대지 경유</dd>
+            </dl>
+            <p class="note">할인 기간이 끝나 가격이 올랐을 수 있어요. 결제 전에 장바구니 금액만 다시 확인해 드릴게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="done">
+          <button class="card-head" aria-expanded="false" aria-controls="d6">
             <span class="ico" style="--tint:#E8F9F1" aria-hidden="true">✅</span>
             <span class="head-txt">
               <span class="row1">
                 <span class="title">네이버 쇼핑 리뷰 5건 등록</span>
                 <span class="badge ok">완료</span>
               </span>
-              <span class="meta">오늘 · +350원 적립 → 잔액 650원</span>
+              <span class="meta">+350원 적립 → 잔액 650원</span>
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="card-body" id="d3"><div class="inner"><div class="detail">
+          <div class="card-body" id="d6"><div class="inner"><div class="detail">
             <dl class="kv">
               <dt>등록</dt><dd>리뷰 5건</dd>
               <dt>적립</dt><dd>+350원 → 잔액 650원</dd>
@@ -656,30 +729,166 @@
           </div></div></div>
         </article>
 
-      </div>
-    </section>
-
-    <!-- 최저가 -->
-    <section class="group">
-      <div class="group-head">
-        <h2><span class="gi">✈️</span> 최저가 &amp; 여행 리서치</h2>
-        <span class="cnt">2</span><span class="rule"></span>
-      </div>
-      <div class="cards">
-
-        <article class="card" data-cat="deal">
-          <button class="card-head" aria-expanded="false" aria-controls="d4">
-            <span class="ico" style="--tint:#EAF3FF" aria-hidden="true">✈️</span>
+        <article class="card" data-cat="done">
+          <button class="card-head" aria-expanded="false" aria-controls="d7">
+            <span class="ico" style="--tint:#EFF7F2" aria-hidden="true">🛃</span>
             <span class="head-txt">
               <span class="row1">
-                <span class="title">서울 → 오사카 왕복 최저가</span>
-                <span class="badge best">208,700원</span>
+                <span class="title">개인통관고유부호 배송지 등록</span>
+                <span class="badge ok">정상 확인</span>
               </span>
-              <span class="meta">12월~5월 출발 · 인천 직항 기준</span>
+              <span class="meta">관세청 유니패스에서 등록 상태 확인 완료</span>
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="card-body" id="d4"><div class="inner"><div class="detail">
+          <div class="card-body" id="d7"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>확인처</dt><dd>유니패스 개인통관고유부호 조회</dd>
+              <dt>결과</dt><dd>배송지 등록 정상</dd>
+              <dt>확인일</dt><dd>2026.12.03</dd>
+            </dl>
+            <p class="note">등록이 정상이라 이제 통관 심사만 끝나면 돼요. 개인정보는 이 페이지에 남기지 않았습니다.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="done">
+          <button class="card-head" aria-expanded="false" aria-controls="d8">
+            <span class="ico" style="--tint:#FFF1F6" aria-hidden="true">🎀</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">헬로키티 2D 아이폰 배경화면</span>
+                <span class="badge ok">제작 완료</span>
+              </span>
+              <span class="meta">납작한 2D 그래픽 · 아이폰 화면 비율</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d8"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>스타일</dt><dd>플랫 2D 그래픽</dd>
+              <dt>용도</dt><dd>아이폰 배경화면</dd>
+              <dt>보관</dt><dd>작업 파일 워크스페이스에 보관</dd>
+            </dl>
+            <p class="note">색이나 문구를 바꾸고 싶으면 말씀해 주세요. 같은 스타일로 다시 만들어 드릴게요.</p>
+          </div></div></div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 대기 -->
+    <section class="group">
+      <div class="group-head">
+        <h2><span class="gi">⏳</span> 기다리는 중 · 결정 필요</h2>
+        <span class="cnt">7</span><span class="rule"></span>
+      </div>
+      <div class="cards">
+
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d9">
+            <span class="ico" style="--tint:#FFF8E8" aria-hidden="true">🎫</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">공공기관 상품권 퀴즈 5건</span>
+                <span class="badge hot">12/4 마감</span>
+              </span>
+              <span class="meta">경기도부터 5건 · 제출 동의만 하면 응모</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d9"><div class="inner"><div class="detail">
+            <ul class="tl">
+              <li><b>경기도</b> 5천원 상품권 설문 <span class="d">~12/4</span></li>
+              <li><b>서산시</b> 1만원 상품권 <span class="d">~12/6</span></li>
+              <li><b>수원도시공사</b> 정답 <span class="q">서비스</span> <span class="d">~12/6</span></li>
+              <li><b>전북</b> 정답 <span class="q">국가균형발전</span> <span class="d">~12/6</span></li>
+              <li><b>심평원</b> 정답 <span class="q">통합</span> <span class="d">~12/11</span></li>
+            </ul>
+            <p class="note">경기도가 내일(12/4) 마감이에요. 응모해도 된다고 하시면 정답 넣어서 바로 접수할게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d10">
+            <span class="ico" style="--tint:#EEF7FF" aria-hidden="true">🚀</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">Netlify 배포 연결</span>
+                <span class="badge time">연결 대기</span>
+              </span>
+              <span class="meta">GitHub에는 올라감 · 배포 주소만 남음</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d10"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>상태</dt><dd>Netlify 계정 연결 전</dd>
+              <dt>다음 단계</dt><dd>로그인 후 GitHub 저장소(hwaum22-sys/Eunwoo) 연결</dd>
+              <dt>마지막</dt><dd>배포 주소를 아이폰 홈 화면에 추가</dd>
+            </dl>
+            <p class="note">로그인만 도와주시면 저장소 연결부터 배포 주소 확인까지 제가 마무리할게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d11">
+            <span class="ico" style="--tint:#EAF9EE" aria-hidden="true">🧴</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">올리브영 구매후기 적립</span>
+                <span class="badge time">로그인 대기</span>
+              </span>
+              <span class="meta">로그인만 되면 후기 적립까지 이어서</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d11"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>상태</dt><dd>올리브영 로그인 대기</dd>
+              <dt>다음 단계</dt><dd>로그인 후 구매후기 적립 진행</dd>
+            </dl>
+            <p class="note">로그인만 해주시면 나머지는 제가 처리할게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d12">
+            <span class="ico" style="--tint:#EAF3FF" aria-hidden="true">🚢</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">상하이 황푸강 디너크루즈</span>
+                <span class="badge time">날짜 대기</span>
+              </span>
+              <span class="meta">행복한 선장 강상·신낙원 · ￥285부터</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d12"><div class="inner"><div class="detail">
+            <div class="price best">
+              <span class="who"><span class="tag">최저</span>취날 · 행복한 선장 <span>1인</span></span>
+              <span class="amt">￥285~</span>
+            </div>
+            <dl class="kv">
+              <dt>필요한 것</dt><dd>탑승 날짜 · 인원</dd>
+              <dt>다음 단계</dt><dd>여권 예매 가능한 최저가 상품으로 예약 직전까지 준비</dd>
+            </dl>
+            <p class="note">날짜와 인원만 정해 주시면 결제 직전까지 채워 두고, 결제는 확인받고 진행할게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d13">
+            <span class="ico" style="--tint:#EAF3FF" aria-hidden="true">✈️</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">오사카 항공권 일정</span>
+                <span class="badge best">208,700원</span>
+              </span>
+              <span class="meta">서울→오사카 왕복 최저 · 날짜만 정하면 됨</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d13"><div class="inner"><div class="detail">
             <div class="price best">
               <span class="who"><span class="tag">최저</span>3/3~3/10 · 에어서울 <span>인천 직항</span></span>
               <span class="amt">208,700원</span>
@@ -692,153 +901,12 @@
             <a class="lnk" href="https://www.google.com/travel/flights?q=Flights%20from%20ICN%20to%20KIX" target="_blank" rel="noopener">Google Flights에서 보기
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
+            <p class="note">12/1 조회 기준 가격이에요. 가시는 날짜를 정해 주시면 그 날짜로 다시 잡아볼게요.</p>
           </div></div></div>
         </article>
 
-        <article class="card" data-cat="deal">
-          <button class="card-head" aria-expanded="false" aria-controls="d5">
-            <span class="ico" style="--tint:#FFF1F6" aria-hidden="true">🗑️</span>
-            <span class="head-txt">
-              <span class="row1">
-                <span class="title">헬로키티 벽걸이 쓰레기통 최저가</span>
-                <span class="badge best">28,960원</span>
-              </span>
-              <span class="meta">판매처 4곳 비교 · 쿠폰 적용가 기준</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="card-body" id="d5"><div class="inner"><div class="detail">
-            <div class="price best">
-              <span class="who"><span class="tag">최저</span>네이버 · 비욘드오브젝트 <span>쿠폰가</span></span>
-              <span class="amt">28,960원</span>
-            </div>
-            <div class="price"><span class="who">G마켓 <span>국내 무료배송</span></span><span class="amt">29,490원</span></div>
-            <div class="price"><span class="who">알리 <span>재고 1개</span></span><span class="amt">29,308원</span></div>
-            <div class="price"><span class="who">쿠팡</span><span class="amt">34,280원</span></div>
-            <a class="lnk" href="https://search.shopping.naver.com/search/all?query=%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0%20%EB%B2%BD%EA%B1%B8%EC%9D%B4%20%EC%93%B0%EB%A0%88%EA%B8%B0%ED%86%B5" target="_blank" rel="noopener">네이버 최저가 보기
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-            </a>
-            <p class="note">알리는 재고가 1개뿐이라 금방 사라질 수 있어요. 쿠폰가 기준 가장 싼 곳은 네이버 28,960원입니다.</p>
-          </div></div></div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- 혜택 -->
-    <section class="group">
-      <div class="group-head">
-        <h2><span class="gi">🎁</span> 혜택 · 이벤트</h2>
-        <span class="cnt">3</span><span class="rule"></span>
-      </div>
-      <div class="cards">
-
-        <article class="card" data-cat="benefit">
-          <button class="card-head" aria-expanded="false" aria-controls="d6">
-            <span class="ico" style="--tint:#EFF4FF" aria-hidden="true">🏛️</span>
-            <span class="head-txt">
-              <span class="row1">
-                <span class="title">2026.12 정부 지원금 마감 순</span>
-                <span class="badge">6건</span>
-              </span>
-              <span class="meta">오늘 장려금부터 12/31까지 · 놓치면 다음 해</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="card-body" id="d6"><div class="inner"><div class="detail">
-            <ul class="tl">
-              <li><b>12/1 근로·자녀장려금</b> 기한 후 신청 마감 <span class="d">오늘</span></li>
-              <li><b>12/10 자치구 청년 응시료</b> 지원 신청 마감 <span class="d">D-9</span></li>
-              <li><b>12/11 농식품바우처</b> 신청 마감 <span class="d">D-10</span></li>
-              <li><b>12/31 에너지바우처</b> · <b>고효율가전</b> · <b>문화누리카드</b> · <b>K-패스</b> 마감 <span class="d">D-30</span></li>
-              <li><b>상시 국민취업지원제도</b> — 언제든 신청 가능</li>
-            </ul>
-            <p class="note">오늘 장려금만 시급해요. 나머지는 12월 중순 전에 하나씩 챙길 수 있게 알려드릴게요.</p>
-          </div></div></div>
-        </article>
-
-        <article class="card" data-cat="benefit">
-          <button class="card-head" aria-expanded="false" aria-controls="d7">
-            <span class="ico" style="--tint:#FFF8E8" aria-hidden="true">🎫</span>
-            <span class="head-txt">
-              <span class="row1">
-                <span class="title">공공기관 상품권 이벤트 5건</span>
-                <span class="badge time">~12/11</span>
-              </span>
-              <span class="meta">정답만 넣으면 응모 끝 · 최대 1만원</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="card-body" id="d7"><div class="inner"><div class="detail">
-            <ul class="tl">
-              <li><b>경기도</b> 5천원 상품권 <span class="d">~12/4</span></li>
-              <li><b>서산시</b> 1만원 상품권 <span class="d">~12/6</span></li>
-              <li><b>수원도시공사</b> 정답 <span class="q">서비스</span> <span class="d">~12/6</span></li>
-              <li><b>전북</b> 정답 <span class="q">국가균형발전</span> <span class="d">~12/6</span></li>
-              <li><b>심평원</b> 정답 <span class="q">통합</span> <span class="d">~12/11</span></li>
-            </ul>
-            <p class="note">경기도가 12/4로 가장 급해요. 응모는 직접 하셔야 하고, 정답과 마감만 정리해 뒀습니다.</p>
-          </div></div></div>
-        </article>
-
-        <article class="card" data-cat="benefit">
-          <button class="card-head" aria-expanded="false" aria-controls="d8">
-            <span class="ico" style="--tint:#F3F1FF" aria-hidden="true">📦</span>
-            <span class="head-txt">
-              <span class="row1">
-                <span class="title">무신사 무료 체험단 20건</span>
-                <span class="badge time">~12/7 모집</span>
-              </span>
-              <span class="meta">5만원 초과 시 제세공과금 22% 주의</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="card-body" id="d8"><div class="inner"><div class="detail">
-            <dl class="kv">
-              <dt>모집</dt><dd>20건 · ~12/7</dd>
-              <dt>조건</dt><dd>5만원 초과 상품은 제세공과금 22% 부담</dd>
-              <dt>응모</dt><dd>무신사 프리유저 페이지에서 직접</dd>
-            </dl>
-            <a class="lnk" href="https://www.musinsa.com/preuser" target="_blank" rel="noopener">무신사 체험단 보기
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
-            </a>
-          </div></div></div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- 대기 -->
-    <section class="group">
-      <div class="group-head">
-        <h2><span class="gi">🕓</span> 대기 중인 일</h2>
-        <span class="cnt">3</span><span class="rule"></span>
-      </div>
-      <div class="cards">
-
-        <article class="card" data-cat="reservation">
-          <button class="card-head" aria-expanded="false" aria-controls="d9">
-            <span class="ico" style="--tint:#EAF9EE" aria-hidden="true">🛍️</span>
-            <span class="head-txt">
-              <span class="row1">
-                <span class="title">올리브영 구매후기 적립</span>
-                <span class="badge time">로그인 대기</span>
-              </span>
-              <span class="meta">로그인만 되면 후기 적립까지 이어서 진행</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="card-body" id="d9"><div class="inner"><div class="detail">
-            <dl class="kv">
-              <dt>상태</dt><dd>올리브영 로그인 대기</dd>
-              <dt>다음 단계</dt><dd>로그인 후 구매후기 적립 진행</dd>
-            </dl>
-            <p class="note">로그인만 해주시면 나머지는 제가 처리할게요.</p>
-          </div></div></div>
-        </article>
-
-        <article class="card" data-cat="reservation">
-          <button class="card-head" aria-expanded="false" aria-controls="d10">
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d14">
             <span class="ico" style="--tint:#FDEFF5" aria-hidden="true">📱</span>
             <span class="head-txt">
               <span class="row1">
@@ -849,28 +917,28 @@
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="card-body" id="d10"><div class="inner"><div class="detail">
+          <div class="card-body" id="d14"><div class="inner"><div class="detail">
             <dl class="kv">
               <dt>필요한 것</dt><dd>인스타그램 데이터 내보내기 ZIP</dd>
-              <dt>다음 단계</dt><dd>ZIP을 첨부해 주시면 팔로워 목록을 정리</dd>
+              <dt>다음 단계</dt><dd>ZIP을 주시면 팔로워 목록을 정리</dd>
             </dl>
             <p class="note">ZIP에는 로그인 정보가 없으니, 파일만 주시면 제가 분석해서 정리해 드려요.</p>
           </div></div></div>
         </article>
 
-        <article class="card" data-cat="reservation">
-          <button class="card-head" aria-expanded="false" aria-controls="d11">
+        <article class="card" data-cat="wait">
+          <button class="card-head" aria-expanded="false" aria-controls="d15">
             <span class="ico" style="--tint:#EFF7F2" aria-hidden="true">🧹</span>
             <span class="head-txt">
               <span class="row1">
-                <span class="title">안 쓰는 사이트 탈퇴</span>
-                <span class="badge time">진행 대기</span>
+                <span class="title">안 쓰는 사이트 정리</span>
+                <span class="badge time">목록 대기</span>
               </span>
-              <span class="meta">정리할 사이트 목록 확정 대기</span>
+              <span class="meta">탈퇴할 사이트 목록 확정 대기</span>
             </span>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
           </button>
-          <div class="card-body" id="d11"><div class="inner"><div class="detail">
+          <div class="card-body" id="d15"><div class="inner"><div class="detail">
             <dl class="kv">
               <dt>상태</dt><dd>탈퇴 대상 목록 확정 대기</dd>
               <dt>다음 단계</dt><dd>목록이 정해지면 순서대로 탈퇴 진행</dd>
@@ -882,11 +950,71 @@
       </div>
     </section>
 
+    <!-- 혜택 -->
+    <section class="group">
+      <div class="group-head">
+        <h2><span class="gi">🎁</span> 혜택 · 이벤트</h2>
+        <span class="cnt">2</span><span class="rule"></span>
+      </div>
+      <div class="cards">
+
+        <article class="card" data-cat="benefit">
+          <button class="card-head" aria-expanded="false" aria-controls="d16">
+            <span class="ico" style="--tint:#EFF4FF" aria-hidden="true">🏛️</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">12월 정부 지원금 마감 순</span>
+                <span class="badge">~12/31</span>
+              </span>
+              <span class="meta">이번 달 남은 마감 · 놓치면 다음 해</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d16"><div class="inner"><div class="detail">
+            <ul class="tl">
+              <li><b>12/10 자치구 청년 응시료</b> 지원 신청 마감 <span class="d">D-7</span></li>
+              <li><b>12/11 농식품바우처</b> 신청 마감 <span class="d">D-8</span></li>
+              <li><b>12/31 에너지바우처</b> · <b>고효율가전</b> · <b>문화누리카드</b> · <b>K-패스</b> 마감 <span class="d">D-28</span></li>
+              <li><b>상시 국민취업지원제도</b> — 언제든 신청 가능</li>
+            </ul>
+            <p class="note">근로장려금은 413,000원 지급 결정으로 마무리됐어요. 나머지는 마감 전에 하나씩 챙길 수 있게 알려드릴게요.</p>
+          </div></div></div>
+        </article>
+
+        <article class="card" data-cat="benefit">
+          <button class="card-head" aria-expanded="false" aria-controls="d17">
+            <span class="ico" style="--tint:#F3F1FF" aria-hidden="true">📦</span>
+            <span class="head-txt">
+              <span class="row1">
+                <span class="title">무신사 무료 체험단</span>
+                <span class="badge time">~12/7 모집</span>
+              </span>
+              <span class="meta">20건 이상 모집 · 5만원 초과는 세금 22%</span>
+            </span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="card-body" id="d17"><div class="inner"><div class="detail">
+            <dl class="kv">
+              <dt>모집</dt><dd>20건 이상 · ~12/7</dd>
+              <dt>발표</dt><dd>12/9</dd>
+              <dt>배송</dt><dd>12/11</dd>
+              <dt>조건</dt><dd>5만원 초과 상품은 제세공과금 22% 부담</dd>
+            </dl>
+            <a class="lnk" href="https://www.musinsa.com/preuser" target="_blank" rel="noopener">무신사 체험단 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+            <p class="note">응모는 직접 하셔야 해요. 원하시는 상품을 골라 주시면 조건을 비교해 드릴게요.</p>
+          </div></div></div>
+        </article>
+
+      </div>
+    </section>
+
     <div class="empty" id="empty">조건에 맞는 항목이 없어요 🔍<span>다른 검색어를 넣거나 위 탭을 눌러보세요.</span></div>
 
     <footer class="foot">
-      <b>모찌</b>가 정리한 2026.12.01 비서실 기록 · 확인된 내용만 담았어요<br>
-      마지막 업데이트 2026.12.01 04:45 KST
+      <b>모찌</b>가 정리한 2026.12.03 비서실 기록 · 확인된 내용만 담았어요<br>
+      마지막 업데이트 2026.12.03 05:17 KST
     </footer>
   </main>
 </div>
